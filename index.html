@@ -3789,6 +3789,8 @@ html body #story .our-xr-lens{overflow:visible;touch-action:none;-webkit-user-se
 html body #story .our-xr-lens.is-drag{cursor:grabbing}
 html body #story .our-xr-lens:focus{outline:none}
 html body #story .our-xr-lens:focus-visible{outline:3px solid var(--ds-focus)}
+html body #story.screen:not(.our-fx) .story-bar-inner{row-gap:6px!important} /* 12-28 4종: 연습 단계만 6px 이라 단계를 넘길 때 위쪽 줄이 6px 오르내리던 것 → 모두 6px */
+html body #story.screen:not(.our-fx) .story-nav .nav-prev.nav-exit::before{content:none} /* 12-28 「다른 검사 보기」 왼쪽의 뜻 없는 회색 점 */
 html body .p-toast{pointer-events:none} /* 12-23 말풍선이 [다음 단계]를 덮어 눌러도 안 넘어가던 것 */
 .our-ln-heart{transform-box:fill-box;transform-origin:center;animation:ourLnBeat 1.6s ease-in-out infinite}
 @keyframes ourLnBeat{0%,60%,100%{transform:scale(1)}22%{transform:scale(1.12)}}
